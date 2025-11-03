@@ -1,0 +1,103 @@
+.book-Now{
+     background: url("Destination.jpg") no-repeat center center/cover;
+      width: 2000px;
+      height: 800px;
+      position: relative;
+}
+    .booking {
+      padding: 50px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      width:400px;
+      text-align: center;
+      margin-left: 500px;
+      margin-top: 0px;
+    }
+    .booking h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .booking input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .booking button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #2575fc;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .booking button:hover {
+      background: #1a5edb;
+    }
+    .booking a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+
+    .booking a:hover {
+      text-decoration: underline;
+    }
+        .navbar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 10;
+    }
+
+    .navbar .logo {
+      font-size: 30px;
+      font-weight: bold;
+      color: rgb(255, 255, 255);
+      letter-spacing: 1px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 80px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: rgb(175, 172, 170);
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: rgb(205, 201, 196);
+    }
+
+    .navbar .btn {
+      background: rgb(226, 224, 221);
+      border: none;
+      padding: 10px 22px;
+      color: white;
+      cursor: pointer;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navbar .btn:hover {
+      background: #ffffff;
+    }
